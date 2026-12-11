@@ -1,2 +1,2 @@
 # PancakeOS-Prototype
-The first versiin of PancakeOS usually called "PancakeOS Prototype"
+The first version of PancakeOS usually called "PancakeOS Prototype"
